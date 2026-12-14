@@ -1,0 +1,64 @@
+/* Style simple du tableau de gestion des personnes */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #087eae;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    border: 1px solid #dddddd;
+    padding: 8px;
+}
+
+.col_number {
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+}
+
+tfoot {
+    background-color: #eeeeee;
+}
+
+.actions {
+    margin-top: 15px;
+    text-align: right;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 12px;
+    color: white;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.green { background-color: green; }
+.blue { background-color: #087eae; }
+.red { background-color: red; }
+.yellow { background-color: #b58b00; }
